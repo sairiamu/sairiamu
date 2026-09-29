@@ -85,9 +85,15 @@
       <div align="center"><a href="https://github.com/sairiamu/lumio">Repo</a> · <a href="https://github.com/sairiamu/lumio/tags">Live Demo</a></div>
     </td>
     <td width="50%" align="center">
-      <h4 align="center">🔹 Project Name</h4>
-      <p align="center">Short description of what it does and why it matters.</p>
-      <p align="center"><b>Stack:</b> Tech, Tech, Tech</p>
+      <h4 align="center">🔹 40Labs</h4>
+      <p align="center">**40Labs | Health, Reimagined 🧬**
+
+Building a connected healthcare ecosystem through **digital health, e-pharmacy, telehealth, AI, medical innovation & smarter healthcare management.**
+
+🌍 Built for Tanzania & Africa
+💡 Technology for better healthcare
+</p>
+      <p align="center"><b>Stack:</b> Full stack dev, System dev, Cloud, AI/ML</p>
       <div align="center"><a href="#">Repo</a> · <a href="#">Live Demo</a></div>
     </td>
   </tr>
