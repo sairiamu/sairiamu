@@ -1,5 +1,5 @@
 
-### Hi, I'm Sairiamu 👋
+### Hi, I'm Sairiamu 
 
 Full-Stack Engineer · Systems & Infra · AI/Agentic Builder
 
